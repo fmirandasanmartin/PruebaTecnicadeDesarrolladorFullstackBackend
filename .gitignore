@@ -1,0 +1,81 @@
+# CodeIgniter 4 .gitignore
+
+# Composer
+/vendor/
+/composer.lock
+
+# Environment files
+.env
+.env.testing
+
+# CodeIgniter cache
+/writable/cache/*
+!/writable/cache/.gitkeep
+
+# CodeIgniter logs
+/writable/logs/*
+!/writable/logs/.gitkeep
+
+# CodeIgniter session files
+/writable/session/*
+!/writable/session/.gitkeep
+
+# CodeIgniter uploads
+/writable/uploads/*
+!/writable/uploads/.gitkeep
+
+# CodeIgniter debugging files
+/writable/debugbar/*
+!/writable/debugbar/.gitkeep
+
+# System files
+*.DS_Store
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node modules (if using)
+/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Docker volumes
+/mysql_data/
+
+# Test results
+/build/
+/coverage/
+phpunit.xml.bak
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHPUnit
+.phpunit.result.cache
+/tests/_output/
+
+# Application specific
+/public/uploads/
+/public/assets/cache/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
