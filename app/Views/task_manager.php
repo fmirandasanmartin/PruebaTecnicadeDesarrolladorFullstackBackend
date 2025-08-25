@@ -9,7 +9,7 @@
 <body>
     <div class="container">
         <header>
-            <h1>📝 Gestor de Tareas</h1>
+            <h1>Gestor de Tareas</h1>
             <p class="subtitle">Administra tus tareas de manera eficiente</p>
         </header>
 
@@ -42,8 +42,8 @@
                         maxlength="255"
                     >
                     <button type="submit" id="add-btn">
-                        <span id="add-btn-text">➕ Agregar Tarea</span>
-                        <span id="add-btn-loading" class="hidden">⏳ Agregando...</span>
+                        <span id="add-btn-text">Agregar Tarea</span>
+                        <span id="add-btn-loading" class="hidden">Agregando...</span>
                     </button>
                 </div>
             </form>
@@ -52,8 +52,8 @@
         <!-- Lista de tareas -->
         <div class="tasks-container">
             <div class="tasks-header">
-                <h2>📋 Lista de Tareas</h2>
-                <button id="refresh-btn" class="secondary-btn">🔄 Actualizar</button>
+                <h2>Lista de Tareas</h2>
+                <button id="refresh-btn" class="secondary-btn">Actualizar</button>
             </div>
             
             <!-- Loading spinner -->
@@ -64,13 +64,13 @@
 
             <!-- Error message -->
             <div id="error-message" class="error-message hidden">
-                <p>❌ <span id="error-text"></span></p>
-                <button id="retry-btn" class="retry-btn">🔄 Reintentar</button>
+                <p><span id="error-text"></span></p>
+                <button id="retry-btn" class="retry-btn">Reintentar</button>
             </div>
 
             <!-- Empty state -->
             <div id="empty-state" class="empty-state hidden">
-                <h3>📝 No hay tareas</h3>
+                <h3>No hay tareas</h3>
                 <p>¡Crea tu primera tarea para comenzar!</p>
             </div>
 
@@ -82,7 +82,7 @@
         <div id="edit-modal" class="modal hidden">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h3>✏️ Editar Tarea</h3>
+                    <h3>Editar Tarea</h3>
                     <button class="close-btn" id="close-modal">&times;</button>
                 </div>
                 <form id="edit-form">
@@ -100,8 +100,8 @@
                     <div class="form-actions">
                         <button type="button" class="secondary-btn" id="cancel-edit">Cancelar</button>
                         <button type="submit" class="primary-btn">
-                            <span id="save-btn-text">💾 Guardar</span>
-                            <span id="save-btn-loading" class="hidden">⏳ Guardando...</span>
+                            <span id="save-btn-text">Guardar</span>
+                            <span id="save-btn-loading" class="hidden">Guardando...</span>
                         </button>
                     </div>
                 </form>
@@ -114,7 +114,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2024 Task Manager - Prueba Técnica CodeIgniter</p>
+        <p>&copy; 2024 Task Manager</p>
     </footer>
 
     <script src="<?= base_url('js/app.js') ?>"></script>

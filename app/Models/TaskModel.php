@@ -54,7 +54,14 @@ class TaskModel extends Model
      */
     public function getAllTasks(): array
     {
-        return $this->findAll();
+        $tasks = $this->findAll();
+        
+        // Convert completed field to proper boolean
+        foreach ($tasks as &$task) {
+            $task['completed'] = (bool) $task['completed'];
+        }
+        
+        return $tasks;
     }
 
     /**
@@ -62,7 +69,13 @@ class TaskModel extends Model
      */
     public function getTaskById(int $id): ?array
     {
-        return $this->find($id);
+        $task = $this->find($id);
+        
+        if ($task) {
+            $task['completed'] = (bool) $task['completed'];
+        }
+        
+        return $task;
     }
 
     /**
@@ -114,7 +127,11 @@ class TaskModel extends Model
             return false;
         }
 
-        return $this->update($id, ['completed' => !$task['completed']]);
+        // Convert string to boolean, then toggle
+        $currentStatus = (bool) $task['completed'];
+        $newStatus = !$currentStatus;
+
+        return $this->update($id, ['completed' => $newStatus ? 1 : 0]);
     }
 
     /**
